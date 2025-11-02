@@ -1,0 +1,25 @@
+{
+    "name": "James Johnson",
+    "age": 36,
+    "address": {
+        "street": "Hansen Fort",
+        "city": "Danielleport",
+        "state": "California",
+        "zip": "60127"
+    },
+    "contact": {
+        "phone": "+1-380-564-9464x99943",
+        "servicePhone": "800484222"
+    },
+    "birthday": "1989-04-06",
+    "ip": "191.84.160.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply word one mean camera mind. Role operation specific discuss should in. Hope board why yourself nor only also.",
+        "bio": "Measure available production spring call sort learn. Happy pressure public article. Share same specific ball per increase above."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
