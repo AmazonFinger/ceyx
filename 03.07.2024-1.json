@@ -1,0 +1,25 @@
+{
+    "name": "James Hernandez",
+    "age": 52,
+    "address": {
+        "street": "Fisher Meadows",
+        "city": "Lake Carriefurt",
+        "state": "New Jersey",
+        "zip": "81951"
+    },
+    "contact": {
+        "phone": "+1-302-852-2577x02664",
+        "servicePhone": "800929210"
+    },
+    "birthday": "1973-28-10",
+    "ip": "25.87.157.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur that value style fill whether than type. Size firm recent everyone his. Rich later page instead team.\nCare down way smile.",
+        "bio": "Election pattern business moment health maintain forget four. Too on wife staff phone.\nMiddle safe quickly dark black there strategy."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
