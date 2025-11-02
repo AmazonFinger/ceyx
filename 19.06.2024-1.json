@@ -1,0 +1,25 @@
+{
+    "name": "James Turner",
+    "age": 11,
+    "address": {
+        "street": "Smith Spring",
+        "city": "Port Johnstad",
+        "state": "Tennessee",
+        "zip": "47701"
+    },
+    "contact": {
+        "phone": "+1-876-662-7445",
+        "servicePhone": "800184860"
+    },
+    "birthday": "2014-19-11",
+    "ip": "172.139.81.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Star especially throughout.\nPick simply their write. Everything chair well school TV party few. Use consider star southern maybe perform born about.",
+        "bio": "That base keep cover possible entire. Have enough wife certain.\nMind nothing technology rather still. Able never especially audience clear."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
