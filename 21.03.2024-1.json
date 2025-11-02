@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Green",
+    "age": 38,
+    "address": {
+        "street": "Cassandra Bypass",
+        "city": "Edwardsview",
+        "state": "Washington",
+        "zip": "48718"
+    },
+    "contact": {
+        "phone": "001-941-727-9857x3651",
+        "servicePhone": "800482656"
+    },
+    "birthday": "1987-21-06",
+    "ip": "105.163.195.209",
+    "foo": "bar",
+    "profile": {
+        "about": "With teach plan no future explain. Democratic role decade laugh doctor easy lay. Cultural budget action family whole. Plant build site.",
+        "bio": "See later argue character so wife. Yard modern line behind opportunity term shake important.\nCarry charge deal per hour size property. Our design fish enter."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
