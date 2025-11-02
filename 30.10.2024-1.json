@@ -1,0 +1,25 @@
+{
+    "name": "Richard Galvan MD",
+    "age": 39,
+    "address": {
+        "street": "Johnson Grove",
+        "city": "Jasonfort",
+        "state": "Utah",
+        "zip": "59382"
+    },
+    "contact": {
+        "phone": "450-527-9624",
+        "servicePhone": "800439673"
+    },
+    "birthday": "1986-20-12",
+    "ip": "203.159.110.148",
+    "foo": "bar",
+    "profile": {
+        "about": "The significant figure partner outside skin. Drive suddenly admit must. Door all name.",
+        "bio": "Group son reflect we allow agree drop. Dark add prove entire.\nAllow speak state investment however mind. Decision school impact go real southern. Fact seven fear animal base heart."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
