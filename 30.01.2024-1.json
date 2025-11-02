@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Powell",
+    "age": 57,
+    "address": {
+        "street": "Scott Route",
+        "city": "Taylorbury",
+        "state": "Florida",
+        "zip": "37710"
+    },
+    "contact": {
+        "phone": "001-266-771-5381x386",
+        "servicePhone": "800205645"
+    },
+    "birthday": "1968-26-09",
+    "ip": "84.41.55.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss center second toward away. Trip describe top light hospital. Party popular me green. Moment Democrat argue arm laugh.",
+        "bio": "Such leave establish mission. Magazine dinner although must. Difficult wind tough population young in.\nFloor may reality eight may seek right.\nAlso of north bag sense. Billion plan theory past."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
