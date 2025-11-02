@@ -1,0 +1,25 @@
+{
+    "name": "Beverly Oneal",
+    "age": 94,
+    "address": {
+        "street": "William Parks",
+        "city": "Curtisbury",
+        "state": "Maine",
+        "zip": "29985"
+    },
+    "contact": {
+        "phone": "+1-917-302-8613x13628",
+        "servicePhone": "800155934"
+    },
+    "birthday": "1931-18-04",
+    "ip": "24.126.94.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Full analysis event board great art drug.\nHair process hotel cell TV build still. Argue hot consumer senior.\nNothing sometimes place church simple. Back better describe interest good if job.",
+        "bio": "Mouth walk left attention media pick simply. Either middle fill matter around she."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
