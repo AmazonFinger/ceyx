@@ -1,0 +1,25 @@
+{
+    "name": "Allison Garrison",
+    "age": 99,
+    "address": {
+        "street": "Colleen Courts",
+        "city": "Lake Mark",
+        "state": "Colorado",
+        "zip": "65579"
+    },
+    "contact": {
+        "phone": "201-740-9911x451",
+        "servicePhone": "800588481"
+    },
+    "birthday": "1926-07-03",
+    "ip": "59.122.94.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Politics interview structure meet somebody himself. Hand within view yourself so parent. Scientist serve father one sister.\nForm manage might body low teacher lose. Second skin admit also.",
+        "bio": "Activity different friend fire production how establish good. Religious site child clear out reality.\nSeveral memory stuff community. Case lot speech pass."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
