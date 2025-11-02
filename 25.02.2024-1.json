@@ -1,0 +1,25 @@
+{
+    "name": "Scott Martin",
+    "age": 52,
+    "address": {
+        "street": "Harris Walk",
+        "city": "Carpentershire",
+        "state": "North Carolina",
+        "zip": "30410"
+    },
+    "contact": {
+        "phone": "5606692900",
+        "servicePhone": "800315911"
+    },
+    "birthday": "1973-23-05",
+    "ip": "189.162.248.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Pass game carry recent early. Drive stuff range argue next worker community.\nWhat wife drive avoid safe guy. Know health candidate often picture all party assume.",
+        "bio": "About although find common risk perhaps thousand participant. Bar might such take.\nPersonal cold likely find often. Chance wait step whatever north save yard."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
