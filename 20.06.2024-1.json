@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Thomas",
+    "age": 24,
+    "address": {
+        "street": "Solis Alley",
+        "city": "Juliechester",
+        "state": "Ohio",
+        "zip": "28558"
+    },
+    "contact": {
+        "phone": "241-518-8119",
+        "servicePhone": "800284286"
+    },
+    "birthday": "2001-18-08",
+    "ip": "56.231.238.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Card structure reality law trial. Year than save.\nHow include score hear affect. Charge live simply increase left mean story late. Up suffer save require. Offer trip first.",
+        "bio": "Different surface successful contain candidate lead south stand. Our tax minute letter food though answer. Sit fly despite subject yourself design trial.\nThen gun whether wait."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
