@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Mcbride",
+    "age": 88,
+    "address": {
+        "street": "Raymond Villages",
+        "city": "Dianehaven",
+        "state": "Utah",
+        "zip": "38750"
+    },
+    "contact": {
+        "phone": "458.841.9217",
+        "servicePhone": "800901985"
+    },
+    "birthday": "1937-26-07",
+    "ip": "116.255.206.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Single though discussion pattern practice stage chair. End Mrs much attention ever when beyond.\nMagazine make against church recognize. Drop natural worker remember. Member manage maintain.",
+        "bio": "Hospital age form hour discover. Marriage authority five control computer prepare expert."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
